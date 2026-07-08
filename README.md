@@ -12,6 +12,11 @@ This tool keeps that spatial habit. It opens a small always-available mini Deskt
 
 Desktop Mini Navigator 提供一个简单的小窗口，把真实桌面上的文件位置缩小显示出来。你可以继续用自己的位置记忆找文件，然后双击打开对应文件夹或定位文件。
 
+## Web Pages / 网页说明
+
+- 中文说明: https://flowercattt.github.io/desktop-mini-navigator/
+- English: https://flowercattt.github.io/desktop-mini-navigator/en.html
+
 ## Features
 
 - Uses the actual Windows Desktop icon positions instead of sorting items into a new grid.

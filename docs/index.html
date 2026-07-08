@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Desktop Mini Navigator 是一个 Windows 桌面小地图工具，让你在窗口很多时不用回到真实桌面，也能按熟悉的位置打开桌面文件。">
+    <title>Desktop Mini Navigator - 中文说明</title>
+    <link rel="icon" href="assets/desktop-map-logo.ico">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="./" aria-label="Desktop Mini Navigator">
+        <img src="assets/desktop-map-logo.png" alt="">
+        <span>Desktop Mini Navigator</span>
+      </a>
+      <nav class="nav" aria-label="Language and project links">
+        <a class="active" href="./">中文</a>
+        <a href="en.html">English</a>
+        <a href="https://github.com/Flowercattt/desktop-mini-navigator">GitHub</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <h1>不用清空窗口，也能按桌面位置找文件。</h1>
+          <p class="lead">
+            当屏幕上已经打开一堆窗口时，回到桌面再找文件会打断当前工作流。
+            Desktop Mini Navigator 用一个小窗口显示真实桌面图标位置，让你继续靠“文件放在哪里”的记忆打开它。
+          </p>
+          <div class="actions">
+            <a class="button primary" href="https://github.com/Flowercattt/desktop-mini-navigator">查看项目</a>
+            <a class="button secondary" href="#install">安装命令</a>
+          </div>
+        </div>
+
+        <div class="visual" aria-label="Mini desktop concept illustration">
+          <div class="desktop-strip" aria-hidden="true">
+            <div class="mini-icon"><span class="folder-shape"></span><span>Work</span></div>
+            <div class="mini-icon"><span class="folder-shape"></span><span>Paper</span></div>
+            <div class="mini-icon"><span class="file-shape"></span><span>notes.txt</span></div>
+            <div class="mini-icon"><span class="folder-shape"></span><span>Data</span></div>
+            <div class="mini-icon"><span class="file-shape"></span><span>todo.txt</span></div>
+            <div class="mini-icon"><span class="folder-shape"></span><span>Images</span></div>
+            <div class="mini-icon"><span class="folder-shape"></span><span>Code</span></div>
+            <div class="mini-icon"><span class="file-shape"></span><span>report.pdf</span></div>
+          </div>
+          <div class="mini-window">
+            <div class="mini-window-bar">
+              <span class="dot"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+              <span>Mini Desktop</span>
+            </div>
+            <div class="path-row">
+              <span>C:\Users\43729\Desktop\Before Nonlinear Metasurface Design</span>
+              <span class="pin" aria-hidden="true"></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="section-inner">
+          <p class="section-eyebrow">Pain Point / 痛点</p>
+          <h2>问题不是找不到文件名，而是失去了桌面的位置记忆。</h2>
+          <p class="body-text">
+            很多人使用桌面时，不是先搜索精确文件名，而是记住文件大概在左上角、右下角、某个文件夹旁边，或者某一组常用文件中。
+            但当窗口堆满屏幕时，回到真实桌面会很麻烦，也容易打断正在进行的工作。
+          </p>
+        </div>
+      </section>
+
+      <section class="install">
+        <div class="section-inner">
+          <p class="section-eyebrow">How It Helps / 解决方式</p>
+          <h2>把真实桌面缩成一个可随时打开的小地图。</h2>
+          <p class="body-text">
+            这个工具读取 Windows 桌面图标的真实位置，并按比例映射到一个独立小窗口中。
+            你可以像看真实桌面一样找到目标文件，再双击打开文件夹，或在文件资源管理器中定位文件。
+          </p>
+          <div class="grid">
+            <article class="info-card">
+              <h3>位置对应</h3>
+              <p>图标位置来自真实 Windows 桌面，不重新排序成陌生列表。</p>
+            </article>
+            <article class="info-card">
+              <h3>双击打开</h3>
+              <p>文件夹直接打开；文件会在文件资源管理器里定位。</p>
+            </article>
+            <article class="info-card">
+              <h3>容易找到</h3>
+              <p>安装后桌面会出现醒目的 <code>00_DESKTOP_MAP</code> 快捷方式。</p>
+            </article>
+            <article class="info-card">
+              <h3>轻量安全</h3>
+              <p>它是独立 WinForms 工具，不注入文件资源管理器。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="install">
+        <div class="section-inner">
+          <p class="section-eyebrow">Install / 安装</p>
+          <h2>在 Windows PowerShell 中运行安装脚本。</h2>
+          <p class="body-text">
+            从项目根目录执行下面的命令，会在桌面创建 <code>00_DESKTOP_MAP.lnk</code> 快捷方式。
+          </p>
+          <pre class="code-block"><code>powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\scripts\install.ps1</code></pre>
+          <ul class="note-list">
+            <li>需要 Windows 10/11 和 Windows PowerShell 5.1。</li>
+            <li>不需要额外运行时依赖。</li>
+            <li>如果只想临时运行，可以直接执行 <code>src\DesktopMiniNavigator.ps1</code>。</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-inner">
+        <span>Desktop Mini Navigator</span>
+        <a href="en.html">English version</a>
+      </div>
+    </footer>
+  </body>
+</html>

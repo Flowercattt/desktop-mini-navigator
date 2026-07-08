@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Desktop Mini Navigator is a Windows mini desktop map that lets you open Desktop files from remembered icon positions without minimizing every open window.">
+    <title>Desktop Mini Navigator - English</title>
+    <link rel="icon" href="assets/desktop-map-logo.ico">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="./" aria-label="Desktop Mini Navigator">
+        <img src="assets/desktop-map-logo.png" alt="">
+        <span>Desktop Mini Navigator</span>
+      </a>
+      <nav class="nav" aria-label="Language and project links">
+        <a href="./">中文</a>
+        <a class="active" href="en.html">English</a>
+        <a href="https://github.com/Flowercattt/desktop-mini-navigator">GitHub</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <h1>Open Desktop files by position without clearing your windows.</h1>
+          <p class="lead">
+            When many windows are already open, returning to the real Desktop just to open one file interrupts the work in front of you.
+            Desktop Mini Navigator shows a small desktop map that preserves your real icon positions, so you can use spatial memory instead of searching by exact file name.
+          </p>
+          <div class="actions">
+            <a class="button primary" href="https://github.com/Flowercattt/desktop-mini-navigator">View project</a>
+            <a class="button secondary" href="#install">Install command</a>
+          </div>
+        </div>
+
+        <div class="visual" aria-label="Mini desktop concept illustration">
+          <div class="desktop-strip" aria-hidden="true">
+            <div class="mini-icon"><span class="folder-shape"></span><span>Work</span></div>
+            <div class="mini-icon"><span class="folder-shape"></span><span>Paper</span></div>
+            <div class="mini-icon"><span class="file-shape"></span><span>notes.txt</span></div>
+            <div class="mini-icon"><span class="folder-shape"></span><span>Data</span></div>
+            <div class="mini-icon"><span class="file-shape"></span><span>todo.txt</span></div>
+            <div class="mini-icon"><span class="folder-shape"></span><span>Images</span></div>
+            <div class="mini-icon"><span class="folder-shape"></span><span>Code</span></div>
+            <div class="mini-icon"><span class="file-shape"></span><span>report.pdf</span></div>
+          </div>
+          <div class="mini-window">
+            <div class="mini-window-bar">
+              <span class="dot"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+              <span>Mini Desktop</span>
+            </div>
+            <div class="path-row">
+              <span>C:\Users\43729\Desktop\Before Nonlinear Metasurface Design</span>
+              <span class="pin" aria-hidden="true"></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="section-inner">
+          <p class="section-eyebrow">Pain Point</p>
+          <h2>The problem is not only finding a name. It is losing access to your desktop memory.</h2>
+          <p class="body-text">
+            Many people do not start by typing a perfect file name. They remember that a file is near the top-right, beside a folder, in the lower-left corner, or inside a familiar cluster of desktop items.
+            When the screen is full of open windows, reaching the real Desktop becomes extra friction.
+          </p>
+        </div>
+      </section>
+
+      <section class="install">
+        <div class="section-inner">
+          <p class="section-eyebrow">How It Helps</p>
+          <h2>It turns the real Desktop into a small position-preserving map.</h2>
+          <p class="body-text">
+            The tool reads the actual Windows Desktop icon positions and maps them into a standalone mini window.
+            You can find a file the same way you remember it on the real Desktop, then double-click to open a folder or reveal a file in File Explorer.
+          </p>
+          <div class="grid">
+            <article class="info-card">
+              <h3>Position matched</h3>
+              <p>Icons come from the real Windows Desktop layout instead of a newly sorted list.</p>
+            </article>
+            <article class="info-card">
+              <h3>Double-click open</h3>
+              <p>Folders open directly; files are revealed in File Explorer.</p>
+            </article>
+            <article class="info-card">
+              <h3>Easy to find</h3>
+              <p>The installer creates a visible <code>00_DESKTOP_MAP</code> shortcut on the Desktop.</p>
+            </article>
+            <article class="info-card">
+              <h3>Lightweight</h3>
+              <p>It is a standalone WinForms tool, not an injected File Explorer extension.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="install">
+        <div class="section-inner">
+          <p class="section-eyebrow">Install</p>
+          <h2>Run the installer from Windows PowerShell.</h2>
+          <p class="body-text">
+            From the repository root, this command creates the <code>00_DESKTOP_MAP.lnk</code> shortcut on your Desktop.
+          </p>
+          <pre class="code-block"><code>powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\scripts\install.ps1</code></pre>
+          <ul class="note-list">
+            <li>Requires Windows 10/11 and Windows PowerShell 5.1.</li>
+            <li>No external runtime dependencies are required.</li>
+            <li>For a one-time run, execute <code>src\DesktopMiniNavigator.ps1</code> directly.</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-inner">
+        <span>Desktop Mini Navigator</span>
+        <a href="./">中文版说明</a>
+      </div>
+    </footer>
+  </body>
+</html>
